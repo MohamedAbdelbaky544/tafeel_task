@@ -1,0 +1,18 @@
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  remove_alpha_ios: true
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/logo.png
+  color_dark: "#ffffff"
+  android_12:
+    icon_background_color: "#ffffff"
+    icon_background_color_dark: "#ffffff"
+    image: assets/images/logo.png
+  android: true
+  ios: true
+  web: false

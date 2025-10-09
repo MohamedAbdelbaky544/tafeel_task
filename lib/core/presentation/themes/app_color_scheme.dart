@@ -4,7 +4,7 @@ import 'package:tafeel_task/core/presentation/themes/material_colors.dart';
 abstract class AppColorScheme {
   Brightness get brightness;
   MaterialTextColor get textColor;
-  Color get primary => const Color(0xFF0E69AA);
+  Color get primary => const Color(0xFFdf608c);
   Color get infoBlue => const Color(0xFF0E69AA);
   Color get secondary => const Color(0xFF92CD92);
   Color get background => const Color(0xFFFFFFFF);

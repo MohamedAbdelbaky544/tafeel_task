@@ -11,13 +11,13 @@ part of 'user_remote_data_source.dart';
 // ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations,unused_element_parameter
 
 class _UserRemoteDataSourceImpl implements UserRemoteDataSourceImpl {
-  _UserRemoteDataSourceImpl(this._dio, {this.baseUrl});
+  _UserRemoteDataSourceImpl(this._dio, {this.baseUrl, this.errorLogger});
 
   final Dio _dio;
 
   String? baseUrl;
 
-  // final ParseErrorLogger? errorLogger;
+  final ParseErrorLogger? errorLogger;
 
   @override
   Future<BaseResponse<List<UserModel>>> getUsersList({
@@ -51,7 +51,7 @@ class _UserRemoteDataSourceImpl implements UserRemoteDataSourceImpl {
             : List.empty(),
       );
     } on Object catch (e, s) {
-      // errorLogger?.logError(e, s, _options);
+      errorLogger?.logError(e, s, _options);
       rethrow;
     }
     return _value;
@@ -81,7 +81,7 @@ class _UserRemoteDataSourceImpl implements UserRemoteDataSourceImpl {
         (json) => UserModel.fromJson(json as Map<String, dynamic>),
       );
     } on Object catch (e, s) {
-      // errorLogger?.logError(e, s, _options);
+      errorLogger?.logError(e, s, _options);
       rethrow;
     }
     return _value;

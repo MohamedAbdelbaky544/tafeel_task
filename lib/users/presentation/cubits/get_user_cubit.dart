@@ -26,10 +26,10 @@ class GetUserCubit extends PaginationCubit<User, int> {
 
   @override
   void paginate() async {
-    if (state.pages! < totalPages && !state.isPaginateInProgress) {
+    if (existPage < totalPages && !state.isPaginateInProgress) {
       emit(state.copyWith(status: PaginatedListStatus.paginateInProgress));
 
-      final result = await useCase.call(state.pages! + 1);
+      final result = await useCase.call(existPage + 1);
       result.fold(
         (l) => emit(
           state.copyWith(

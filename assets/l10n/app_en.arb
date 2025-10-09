@@ -1,1 +1,13 @@
-{}
+{
+  "home": "Home",
+  "retry": "Retry",
+  "errorMessage": "OOPS! Something went wrong",
+  "accessDeniedMessage": "Access Denied, You have insufficient privileges",
+  "unauthenticatedMessage": "Session is Expired!",
+  "connectionTimeOut": "Connection Time Out!",
+  "noInternetConnection": "No internet connection",
+  "email": "Email:",
+  "userDetails": "User Details",
+  "logs": "Logs",
+  "sorryNoLogsFound": "Sorry No Logs Found"
+}

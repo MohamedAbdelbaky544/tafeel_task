@@ -93,6 +93,72 @@ abstract class Translations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+
+  /// No description provided for @home.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get home;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retry;
+
+  /// No description provided for @errorMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'OOPS! Something went wrong'**
+  String get errorMessage;
+
+  /// No description provided for @accessDeniedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Access Denied, You have insufficient privileges'**
+  String get accessDeniedMessage;
+
+  /// No description provided for @unauthenticatedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Session is Expired!'**
+  String get unauthenticatedMessage;
+
+  /// No description provided for @connectionTimeOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection Time Out!'**
+  String get connectionTimeOut;
+
+  /// No description provided for @noInternetConnection.
+  ///
+  /// In en, this message translates to:
+  /// **'No internet connection'**
+  String get noInternetConnection;
+
+  /// No description provided for @email.
+  ///
+  /// In en, this message translates to:
+  /// **'Email:'**
+  String get email;
+
+  /// No description provided for @userDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'User Details'**
+  String get userDetails;
+
+  /// No description provided for @logs.
+  ///
+  /// In en, this message translates to:
+  /// **'Logs'**
+  String get logs;
+
+  /// No description provided for @sorryNoLogsFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Sorry No Logs Found'**
+  String get sorryNoLogsFound;
 }
 
 class _TranslationsDelegate extends LocalizationsDelegate<Translations> {

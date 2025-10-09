@@ -29,7 +29,7 @@ abstract class InjectableModule {
           request.sendTimeout = (request.data is FormData)
               ? const Duration(milliseconds: 300000)
               : const Duration(milliseconds: 60000);
-          request.connectTimeout = const Duration(milliseconds: 5000);
+          request.connectTimeout = const Duration(milliseconds: 30000);
           request.receiveTimeout = const Duration(milliseconds: 60000);
 
           return handler.next(request);
